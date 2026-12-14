@@ -1,0 +1,307 @@
+{
+  "2024-01-22": {
+    "name": "Special Holiday (Ayodhya Pran Pratishtha)",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-01-26": {
+    "name": "Republic Day",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-03-08": {
+    "name": "Mahashivratri",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-03-25": {
+    "name": "Holi",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-03-29": {
+    "name": "Good Friday",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-04-11": {
+    "name": "Id-Ul-Fitr (Ramzan Id)",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-04-17": {
+    "name": "Ram Navami",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-05-01": {
+    "name": "Maharashtra Day",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-05-20": {
+    "name": "Lok Sabha Elections (Mumbai)",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-06-17": {
+    "name": "Bakri Id (Id-Ul-Adha)",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-07-17": {
+    "name": "Muharram",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-08-15": {
+    "name": "Independence Day",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-10-02": {
+    "name": "Mahatma Gandhi Jayanti",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-11-01": {
+    "name": "Diwali (Laxmi Pujan)",
+    "year": 2024,
+    "type": "MUHURAT_ONLY"
+  },
+  "2024-11-15": {
+    "name": "Guru Nanak Jayanti",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-11-20": {
+    "name": "Maharashtra Assembly Election",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2024-12-25": {
+    "name": "Christmas",
+    "year": 2024,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-01-26": {
+    "name": "Republic Day",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-02-26": {
+    "name": "Mahashivratri",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-03-14": {
+    "name": "Holi",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-03-31": {
+    "name": "Id-Ul-Fitr (Ramzan Id)",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-04-10": {
+    "name": "Mahavir Jayanti",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-04-14": {
+    "name": "Dr. Baba Saheb Ambedkar Jayanti",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-04-18": {
+    "name": "Good Friday",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-05-01": {
+    "name": "Maharashtra Day",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-06-07": {
+    "name": "Bakri Id (Id-Ul-Adha)",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-07-06": {
+    "name": "Muharram",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-08-15": {
+    "name": "Independence Day",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-08-27": {
+    "name": "Ganesh Chaturthi",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-10-02": {
+    "name": "Mahatma Gandhi Jayanti / Dussehra",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-10-21": {
+    "name": "Diwali (Laxmi Pujan)",
+    "year": 2025,
+    "type": "MUHURAT_ONLY"
+  },
+  "2025-10-22": {
+    "name": "Diwali Balipratipada",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-11-05": {
+    "name": "Guru Nanak Jayanti",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2025-12-25": {
+    "name": "Christmas",
+    "year": 2025,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-01-26": {
+    "name": "Republic Day",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-02-17": {
+    "name": "Mahashivratri",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-03-04": {
+    "name": "Holi",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-03-20": {
+    "name": "Id-Ul-Fitr (Ramzan Id)",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-04-03": {
+    "name": "Good Friday",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-04-14": {
+    "name": "Dr. Baba Saheb Ambedkar Jayanti",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-04-21": {
+    "name": "Ram Navami",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-05-01": {
+    "name": "Maharashtra Day",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-05-27": {
+    "name": "Bakri Id (Id-Ul-Adha)",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-06-26": {
+    "name": "Muharram",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-08-15": {
+    "name": "Independence Day",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-09-14": {
+    "name": "Ganesh Chaturthi",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-10-02": {
+    "name": "Mahatma Gandhi Jayanti",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-10-20": {
+    "name": "Dussehra",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-11-09": {
+    "name": "Diwali (Laxmi Pujan)",
+    "year": 2026,
+    "type": "MUHURAT_ONLY"
+  },
+  "2026-11-10": {
+    "name": "Diwali Balipratipada",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-11-24": {
+    "name": "Guru Nanak Jayanti / Kartik Purnima",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2026-12-25": {
+    "name": "Christmas",
+    "year": 2026,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-01-26": {
+    "name": "Republic Day",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-03-08": {
+    "name": "Mahashivratri",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-03-23": {
+    "name": "Holi",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-03-26": {
+    "name": "Good Friday",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-04-14": {
+    "name": "Dr. Baba Saheb Ambedkar Jayanti",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-05-01": {
+    "name": "Maharashtra Day",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-08-15": {
+    "name": "Independence Day",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-10-02": {
+    "name": "Mahatma Gandhi Jayanti",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  },
+  "2027-12-25": {
+    "name": "Christmas",
+    "year": 2027,
+    "type": "TRADING_HOLIDAY"
+  }
+}
